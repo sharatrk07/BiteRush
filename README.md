@@ -4,6 +4,8 @@ Big cravings, delivered fast. A fast food ordering and table booking app for a k
 
 It is a demo: there are no real orders or payments, and everything you do is saved only in your own browser.
 
+**Live demo: https://biterush-mu.vercel.app**
+
 ![Home page](docs/home.png)
 
 ## Features
